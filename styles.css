@@ -93,6 +93,29 @@ footer.sign bdi{display:block}
 #toast div{background:#fff;color:#000;border-radius:99px;padding:8px 18px;font-weight:800;font-size:13px;box-shadow:0 8px 30px rgba(0,0,0,.5);white-space:nowrap}
 .print-head{display:none}
 
+.clip{font-size:13px;color:var(--mut);margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.paper{background:#fff;color:#141414;border-radius:16px;overflow:hidden;margin-bottom:10px}
+.paper header{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#0c0c0d;color:#fff;padding:14px 16px;border-bottom:5px solid var(--red)}
+.paper header img{height:50px;width:auto}.paper header div{text-align:end}.paper header span{font-size:12px;color:#c9c5c2}
+.paper .pb{padding:16px}
+.paper .to{font-size:12px;color:#6b6562}.paper .to b{display:block;font-size:22px;font-weight:900;color:#141414}
+.paper .meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 0}
+.paper .meta div{border:1px solid #e3dedb;border-radius:10px;padding:6px 10px;min-width:0}
+.paper dt{font-size:11px;font-weight:800;color:var(--red)}.paper dd{margin:0;font-weight:700;font-size:13px;overflow-wrap:anywhere}
+.paper h2{margin:18px 0 8px}
+.paper table{width:100%;border-collapse:collapse}
+.paper th{background:#161618;color:#fff;font-size:12px;padding:6px 10px;text-align:start}
+.paper td{padding:7px 10px;border-bottom:1px solid #e3dedb;overflow-wrap:anywhere}
+.paper th+th,.paper td+td{text-align:center;width:64px}
+.paper .totals{margin-top:14px;break-inside:avoid}
+.paper .totals>div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 10px}
+.paper .totals span:last-child{text-align:end;font-weight:800}
+.paper .totals .fin{background:var(--red);color:#fff;border-radius:12px;font-size:18px;font-weight:900;margin-top:6px;padding:12px}
+.paper .note{font-size:12px;color:#55504d;margin:10px 0 0}
+.paper .signs{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:56px;break-inside:avoid}
+.paper .signs div{border-top:1px solid #999;text-align:center;font-size:12px;padding-top:4px}
+.paper footer{display:flex;justify-content:space-between;background:#0c0c0d;color:#fff;font-size:11px;padding:8px 16px;border-top:3px solid var(--red)}
+
 @page{size:A4;margin:12mm}
 @media print{
   :root{--bg:#fff;--card:#fff;--card2:#fff;--line:#d8d3d0;--txt:#000;--mut:#55504d;--ok:#17744a;--warn:#8a4b04}
@@ -112,4 +135,8 @@ footer.sign bdi{display:block}
   footer.sign{padding:14px 0 0}
   body.p-client .internal,body.p-quote .internal{display:none!important}
   body.p-quote main>*:not(#pricing):not(.print-head){display:none!important}
+  .paper{border-radius:0;margin:0;border:1px solid #e3dedb}
+  body.quote-view header.top,body.quote-view footer.sign,body.quote-view .print-head{display:none!important}
+  body.quote-view main{padding:0}
+  .clip{display:none}
 }
